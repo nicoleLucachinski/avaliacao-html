@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    background: #633c2e;
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+.contato {
+    text-align: center;
+    padding: 40px;
+}
+
+.contato h1 {
+    font-size: 34px;
+    margin-bottom: 5px;
+}
+
+.contato p {
+    margin-bottom: 30px;
+}
+
+.conteudo {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Caixas de Informações */
+.info-boxes {
+    width: 45%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.box {
+    background: #4b2f25;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* Formulário */
+.form-box {
+    width: 40%;
+    background: #4b2f25;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.form-box h2 {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    background: #3a251d;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    color: white;
+    margin-top: 5px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    width: 100%;
+    background: #f2c94c;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Mapa */
+.mapa {
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+}
